@@ -1,0 +1,210 @@
+.match-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  transition: all 0.2s;
+}
+
+.match-card:hover {
+  border-color: var(--border-light);
+}
+
+.match-card.has-result {
+  border-left: 3px solid var(--green);
+}
+
+.match-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.match-date {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.match-group {
+  font-size: 11px;
+  color: var(--accent-light);
+  font-weight: 600;
+}
+
+.match-teams {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.match-team {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.match-team:last-child {
+  justify-content: flex-end;
+}
+
+.match-team.winner .team-code {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.team-flag {
+  font-size: 22px;
+}
+
+.team-code {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.match-score-area {
+  min-width: 80px;
+  text-align: center;
+}
+
+.score-display {
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: background 0.2s;
+}
+
+.score-display:hover {
+  background: var(--bg-card-hover);
+}
+
+.score-num {
+  font-size: 20px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+.score-sep {
+  margin: 0 6px;
+  color: var(--text-muted);
+}
+
+.score-predicted {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.score-prob-pct {
+  display: block;
+  font-size: 9px;
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.score-inputs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.score-input {
+  width: 40px;
+  padding: 4px;
+  text-align: center;
+  background: var(--bg-input);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 16px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.score-input:focus {
+  outline: none;
+  border-color: var(--accent-light);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+.match-edit-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  justify-content: center;
+}
+
+.btn-sm {
+  padding: 4px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font);
+}
+
+.btn-save {
+  background: var(--green);
+  color: white;
+}
+
+.btn-clear {
+  background: var(--red);
+  color: white;
+}
+
+.btn-cancel {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.match-prediction {
+  margin-top: 8px;
+}
+
+.prob-bar {
+  display: flex;
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: var(--bg-input);
+}
+
+.prob-seg {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.prob-a { background: var(--accent); }
+.prob-draw { background: var(--text-muted); }
+.prob-b { background: var(--orange); }
+
+.prob-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.btn-edit-score {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 4px;
+  background: transparent;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: var(--font);
+}
+
+.btn-edit-score:hover {
+  border-color: var(--accent);
+  color: var(--accent-light);
+}

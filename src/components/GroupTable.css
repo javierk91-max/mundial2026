@@ -1,0 +1,57 @@
+.group-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.group-table th {
+  text-align: center;
+  padding: 6px 8px;
+  border-bottom: 2px solid var(--border);
+  color: var(--text-muted);
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.group-table th:nth-child(2) {
+  text-align: left;
+}
+
+.group-table td {
+  text-align: center;
+  padding: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.group-table .team-cell-tbl {
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.group-table tr.qualified {
+  background: var(--green-bg);
+}
+
+.group-table tr.third {
+  background: var(--yellow-bg);
+}
+
+.pos-cell {
+  color: var(--text-muted);
+  width: 30px;
+}
+
+.pts-cell {
+  font-weight: 700;
+  color: var(--accent-light);
+}
+
+.positive {
+  color: var(--green);
+}
+
+.negative {
+  color: var(--red);
+}

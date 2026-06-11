@@ -1,0 +1,61 @@
+[
+  {"id":"MEX","name":"México","code":"MEX","flag":"🇲🇽","confederation":"CONCACAF","fifaRanking":15,"isHost":true},
+  {"id":"RSA","name":"Sudáfrica","code":"RSA","flag":"🇿🇦","confederation":"CAF","fifaRanking":59},
+  {"id":"KOR","name":"Corea del Sur","code":"KOR","flag":"🇰🇷","confederation":"AFC","fifaRanking":23},
+  {"id":"CZE","name":"Chequia","code":"CZE","flag":"🇨🇿","confederation":"UEFA","fifaRanking":36},
+
+  {"id":"CAN","name":"Canadá","code":"CAN","flag":"🇨🇦","confederation":"CONCACAF","fifaRanking":33,"isHost":true},
+  {"id":"BIH","name":"Bosnia y Herz.","code":"BIH","flag":"🇧🇦","confederation":"UEFA","fifaRanking":56},
+  {"id":"QAT","name":"Qatar","code":"QAT","flag":"🇶🇦","confederation":"AFC","fifaRanking":40},
+  {"id":"SUI","name":"Suiza","code":"SUI","flag":"🇨🇭","confederation":"UEFA","fifaRanking":21},
+
+  {"id":"BRA","name":"Brasil","code":"BRA","flag":"🇧🇷","confederation":"CONMEBOL","fifaRanking":4},
+  {"id":"MAR","name":"Marruecos","code":"MAR","flag":"🇲🇦","confederation":"CAF","fifaRanking":16},
+  {"id":"HAI","name":"Haití","code":"HAI","flag":"🇭🇹","confederation":"CONCACAF","fifaRanking":88},
+  {"id":"SCO","name":"Escocia","code":"SCO","flag":"🏴󠁧󠁢󠁳󠁣󠁴󠁿","confederation":"UEFA","fifaRanking":52},
+
+  {"id":"USA","name":"Estados Unidos","code":"USA","flag":"🇺🇸","confederation":"CONCACAF","fifaRanking":11,"isHost":true},
+  {"id":"PAR","name":"Paraguay","code":"PAR","flag":"🇵🇾","confederation":"CONMEBOL","fifaRanking":29},
+  {"id":"AUS","name":"Australia","code":"AUS","flag":"🇦🇺","confederation":"AFC","fifaRanking":38},
+  {"id":"TUR","name":"Turquía","code":"TUR","flag":"🇹🇷","confederation":"UEFA","fifaRanking":20},
+
+  {"id":"GER","name":"Alemania","code":"GER","flag":"🇩🇪","confederation":"UEFA","fifaRanking":10},
+  {"id":"CUW","name":"Curazao","code":"CUW","flag":"🇨🇼","confederation":"CONCACAF","fifaRanking":110},
+  {"id":"CIV","name":"Costa de Marfil","code":"CIV","flag":"🇨🇮","confederation":"CAF","fifaRanking":31},
+  {"id":"ECU","name":"Ecuador","code":"ECU","flag":"🇪🇨","confederation":"CONMEBOL","fifaRanking":26},
+
+  {"id":"NED","name":"Países Bajos","code":"NED","flag":"🇳🇱","confederation":"UEFA","fifaRanking":7},
+  {"id":"JPN","name":"Japón","code":"JPN","flag":"🇯🇵","confederation":"AFC","fifaRanking":17},
+  {"id":"SWE","name":"Suecia","code":"SWE","flag":"🇸🇪","confederation":"UEFA","fifaRanking":35},
+  {"id":"TUN","name":"Túnez","code":"TUN","flag":"🇹🇳","confederation":"CAF","fifaRanking":39},
+
+  {"id":"BEL","name":"Bélgica","code":"BEL","flag":"🇧🇪","confederation":"UEFA","fifaRanking":8},
+  {"id":"EGY","name":"Egipto","code":"EGY","flag":"🇪🇬","confederation":"CAF","fifaRanking":28},
+  {"id":"IRN","name":"Irán","code":"IRN","flag":"🇮🇷","confederation":"AFC","fifaRanking":32},
+  {"id":"NZL","name":"Nueva Zelanda","code":"NZL","flag":"🇳🇿","confederation":"OFC","fifaRanking":95},
+
+  {"id":"ESP","name":"España","code":"ESP","flag":"🇪🇸","confederation":"UEFA","fifaRanking":5},
+  {"id":"CPV","name":"Cabo Verde","code":"CPV","flag":"🇨🇻","confederation":"CAF","fifaRanking":62},
+  {"id":"SAU","name":"Arabia Saudita","code":"SAU","flag":"🇸🇦","confederation":"AFC","fifaRanking":41},
+  {"id":"URU","name":"Uruguay","code":"URU","flag":"🇺🇾","confederation":"CONMEBOL","fifaRanking":13},
+
+  {"id":"FRA","name":"Francia","code":"FRA","flag":"🇫🇷","confederation":"UEFA","fifaRanking":2},
+  {"id":"SEN","name":"Senegal","code":"SEN","flag":"🇸🇳","confederation":"CAF","fifaRanking":18},
+  {"id":"IRQ","name":"Irak","code":"IRQ","flag":"🇮🇶","confederation":"AFC","fifaRanking":55},
+  {"id":"NOR","name":"Noruega","code":"NOR","flag":"🇳🇴","confederation":"UEFA","fifaRanking":25},
+
+  {"id":"ARG","name":"Argentina","code":"ARG","flag":"🇦🇷","confederation":"CONMEBOL","fifaRanking":1},
+  {"id":"ALG","name":"Argelia","code":"ALG","flag":"🇩🇿","confederation":"CAF","fifaRanking":34},
+  {"id":"AUT","name":"Austria","code":"AUT","flag":"🇦🇹","confederation":"UEFA","fifaRanking":22},
+  {"id":"JOR","name":"Jordania","code":"JOR","flag":"🇯🇴","confederation":"AFC","fifaRanking":68},
+
+  {"id":"POR","name":"Portugal","code":"POR","flag":"🇵🇹","confederation":"UEFA","fifaRanking":6},
+  {"id":"COD","name":"RD Congo","code":"COD","flag":"🇨🇩","confederation":"CAF","fifaRanking":50},
+  {"id":"UZB","name":"Uzbekistán","code":"UZB","flag":"🇺🇿","confederation":"AFC","fifaRanking":58},
+  {"id":"COL","name":"Colombia","code":"COL","flag":"🇨🇴","confederation":"CONMEBOL","fifaRanking":12},
+
+  {"id":"ENG","name":"Inglaterra","code":"ENG","flag":"🏴󠁧󠁢󠁥󠁮󠁧󠁿","confederation":"UEFA","fifaRanking":3},
+  {"id":"CRO","name":"Croacia","code":"CRO","flag":"🇭🇷","confederation":"UEFA","fifaRanking":14},
+  {"id":"GHA","name":"Ghana","code":"GHA","flag":"🇬🇭","confederation":"CAF","fifaRanking":36},
+  {"id":"PAN","name":"Panamá","code":"PAN","flag":"🇵🇦","confederation":"CONCACAF","fifaRanking":45}
+]

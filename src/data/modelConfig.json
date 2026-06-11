@@ -1,0 +1,18 @@
+{
+  "weights": {
+    "fifaRanking": 0.25,
+    "offensive": 0.20,
+    "defensive": 0.15,
+    "form": 0.15,
+    "squadValue": 0.10,
+    "homeAdvantage": 0.10,
+    "momentum": 0.05
+  },
+  "homeBoost": 0.08,
+  "nearHomeBoost": 0.03,
+  "drawFactor": 0.27,
+  "avgGoalsPerMatch": 2.65,
+  "simulations": 10000,
+  "momentumDecay": 0.85,
+  "description": "El modelo calcula un rating dinámico por equipo combinando: ranking FIFA (25%), rating ofensivo (20%), rating defensivo (15%), forma reciente (15%), valor del plantel (10%), ventaja de localía (10%) y momentum en el torneo (5%). Para cada partido, se calculan goles esperados usando distribución Poisson basada en la diferencia de ratings ofensivos/defensivos. La simulación Monte Carlo ejecuta el torneo completo N veces para estimar probabilidades."
+}
